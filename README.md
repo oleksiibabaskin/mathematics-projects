@@ -1,2 +1,3 @@
 # mathematics-projects
-a collection of mathematics projects completed independently or in collaboration with others
+Hi! I'm Oleksii Babaskin, a final year MSci Mathematics student at the University of Glasgow. Here are some of the mathematics projects I've worked on, both independently and in collaboration with others.
+
